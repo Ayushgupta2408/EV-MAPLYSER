@@ -1,1 +1,2 @@
 # EV-MAPLYSER
+**EV-MAPLYSER** is a data-driven project designed to analyze and evaluate geographic, demographic, traffic, and infrastructure data to identify optimal locations for future Electric Vehicle (EV) charging stations. The system helps planners and stakeholders make informed decisions by mapping demand patterns, assessing accessibility, and supporting sustainable EV infrastructure development.
